@@ -1,6 +1,5 @@
-/db/securedesk.sqlite
+/db/*.sqlite
+/uploads/
+.env
 /vendor/
 /node_modules/
-.env
-.DS_Store
-Thumbs.db
